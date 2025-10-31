@@ -9,6 +9,11 @@ const Dashboard = () => {
   const navigate = useNavigate();
   const { user, signOut } = useAuth();
 
+  const handleSignOut = async () => {
+    await signOut();
+    navigate('/auth');
+  };
+
   useEffect(() => {
     if (!user) {
       navigate('/auth');
@@ -29,7 +34,7 @@ const Dashboard = () => {
               HealthAI
             </h1>
           </div>
-          <Button variant="outline" onClick={signOut} className="gap-2">
+          <Button variant="outline" onClick={handleSignOut} className="gap-2">
             <LogOut className="w-4 h-4" />
             Logout
           </Button>

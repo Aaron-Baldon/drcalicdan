@@ -1,7 +1,6 @@
 import { createContext, useContext, useEffect, useState, ReactNode } from 'react';
 import { User, Session } from '@supabase/supabase-js';
 import { supabase } from '@/integrations/supabase/client';
-import { useNavigate } from 'react-router-dom';
 
 interface AuthContextType {
   user: User | null;
@@ -16,7 +15,6 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
 export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const [user, setUser] = useState<User | null>(null);
   const [session, setSession] = useState<Session | null>(null);
-  const navigate = useNavigate();
 
   useEffect(() => {
     const { data: { subscription } } = supabase.auth.onAuthStateChange(
@@ -48,10 +46,6 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       }
     });
     
-    if (!error) {
-      navigate('/dashboard');
-    }
-    
     return { error };
   };
 
@@ -61,16 +55,11 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       password,
     });
     
-    if (!error) {
-      navigate('/dashboard');
-    }
-    
     return { error };
   };
 
   const signOut = async () => {
     await supabase.auth.signOut();
-    navigate('/auth');
   };
 
   return (
