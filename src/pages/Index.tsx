@@ -14,7 +14,7 @@ const Index = () => {
               <Activity className="w-7 h-7 text-primary-foreground" />
             </div>
             <h1 className="text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              HealthAI Diagnosis
+              Dr. Calicdan
             </h1>
           </div>
           <Button onClick={() => navigate('/auth')} className="bg-gradient-to-r from-primary to-accent">
@@ -110,7 +110,7 @@ const Index = () => {
 
       <footer className="container mx-auto px-4 py-8 mt-16 border-t">
         <p className="text-center text-muted-foreground">
-          © 2025 HealthAI Diagnosis. For educational purposes. Consult healthcare professionals for medical advice.
+          © 2025 Dr. Calicdan. For educational purposes. Consult healthcare professionals for medical advice.
         </p>
       </footer>
     </div>

@@ -116,7 +116,7 @@ const Predict = () => {
             <div className="w-10 h-10 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center">
               <Activity className="w-6 h-6 text-primary-foreground" />
             </div>
-            <h1 className="text-2xl font-bold">Health Diagnosis</h1>
+            <h1 className="text-2xl font-bold">Dr. Calicdan - Health Diagnosis</h1>
           </div>
         </div>
       </header>

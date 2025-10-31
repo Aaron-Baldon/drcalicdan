@@ -31,7 +31,7 @@ const Dashboard = () => {
               <Activity className="w-6 h-6 text-primary-foreground" />
             </div>
             <h1 className="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              HealthAI
+              Dr. Calicdan
             </h1>
           </div>
           <Button variant="outline" onClick={handleSignOut} className="gap-2">

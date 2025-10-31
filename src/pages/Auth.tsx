@@ -90,7 +90,7 @@ const Auth = () => {
             <Activity className="w-8 h-8 text-primary-foreground" />
           </div>
           <CardTitle className="text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-            HealthAI Diagnosis
+            Dr. Calicdan
           </CardTitle>
           <CardDescription className="text-base">
             {isLogin ? 'Welcome back! Sign in to continue' : 'Create your account to get started'}
