@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Activity, Brain, History, LogOut } from 'lucide-react';
+import { Activity, Brain, History, LogOut, Stethoscope } from 'lucide-react';
 
 const Dashboard = () => {
   const navigate = useNavigate();
@@ -50,7 +50,27 @@ const Dashboard = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <Card 
+              className="cursor-pointer transition-all hover:shadow-elevated hover:scale-105 bg-gradient-to-br from-card to-secondary/20"
+              onClick={() => navigate('/symptoms')}
+            >
+              <CardHeader>
+                <div className="w-14 h-14 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center mb-4 shadow-lg">
+                  <Stethoscope className="w-7 h-7 text-primary-foreground" />
+                </div>
+                <CardTitle className="text-2xl">Symptom Analysis</CardTitle>
+                <CardDescription className="text-base">
+                  Describe symptoms for AI-powered illness detection
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <Button className="w-full bg-gradient-to-r from-primary to-accent">
+                  Analyze Symptoms
+                </Button>
+              </CardContent>
+            </Card>
+
             <Card 
               className="cursor-pointer transition-all hover:shadow-elevated hover:scale-105 bg-gradient-to-br from-card to-secondary/20"
               onClick={() => navigate('/predict')}
@@ -59,7 +79,7 @@ const Dashboard = () => {
                 <div className="w-14 h-14 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center mb-4 shadow-lg">
                   <Brain className="w-7 h-7 text-primary-foreground" />
                 </div>
-                <CardTitle className="text-2xl">Health Diagnosis</CardTitle>
+                <CardTitle className="text-2xl">Diabetes Assessment</CardTitle>
                 <CardDescription className="text-base">
                   Get AI-powered health risk assessment for diabetes
                 </CardDescription>
