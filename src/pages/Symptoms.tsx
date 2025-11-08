@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Activity, ArrowLeft, Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
+import ReactMarkdown from "react-markdown";
 
 const Symptoms = () => {
   const navigate = useNavigate();
@@ -98,8 +99,8 @@ const Symptoms = () => {
                 <CardTitle>Analysis Results</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="prose prose-sm max-w-none whitespace-pre-wrap">
-                  {diagnosis}
+                <div className="prose prose-sm max-w-none">
+                  <ReactMarkdown>{diagnosis}</ReactMarkdown>
                 </div>
                 <div className="mt-6 p-4 bg-muted/50 rounded-lg">
                   <p className="text-sm text-muted-foreground">
