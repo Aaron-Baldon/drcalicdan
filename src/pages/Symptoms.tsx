@@ -21,7 +21,6 @@ const Symptoms = () => {
     }
 
     setIsLoading(true);
-    setDiagnosis("");
 
     try {
       const { data, error } = await supabase.functions.invoke('symptom-diagnosis', {
