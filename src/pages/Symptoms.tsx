@@ -98,14 +98,15 @@ const Symptoms = () => {
                 <CardTitle>Analysis Results</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="prose prose-sm max-w-none">
+                <div className="prose prose-sm max-w-none dark:prose-invert
+                  prose-headings:font-bold prose-h1:text-2xl prose-h1:mb-6 prose-h1:mt-0
+                  prose-h2:text-xl prose-h2:mt-8 prose-h2:mb-4 prose-h2:border-b prose-h2:pb-2
+                  prose-h3:text-lg prose-h3:mt-6 prose-h3:mb-3
+                  prose-p:my-3 prose-p:leading-relaxed
+                  prose-ul:my-4 prose-li:my-1
+                  prose-strong:text-foreground prose-strong:font-semibold
+                  prose-hr:my-8 prose-hr:border-border">
                   <ReactMarkdown>{diagnosis}</ReactMarkdown>
-                </div>
-                <div className="mt-6 p-4 bg-muted/50 rounded-lg">
-                  <p className="text-sm text-muted-foreground">
-                    <strong>Important:</strong> This is an AI-powered analysis for educational purposes only. 
-                    Always consult with a qualified healthcare professional for proper diagnosis and treatment.
-                  </p>
                 </div>
               </CardContent>
             </Card>
